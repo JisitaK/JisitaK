@@ -15,8 +15,9 @@ I'm a passionate **Data Engineer** with extensive experience architecting and bu
 
 ### 📚 Certifications & Credentials
 
-- ✅ Databricks Certified Spark Developer
+- ✅ Databricks Certified Associate Data Engineer
 - ✅ Microsoft Certified Azure Data Engineer
+- ✅ Apache Airflow 3 DAG Authoring Certification
 
 ### 🚀 What I Do
 
@@ -34,7 +35,7 @@ I'm committed to staying at the forefront of data engineering, constantly explor
 
 **Languages:** Python, SQL  
 **Platforms:** Azure, Databricks, Apache Spark  
-**Tools:** Git, Jupyter, VS Code, Data Factory, Synapse
+**Tools:** Github, VS Code, Data Factory, Synapse
 
 ---
 
