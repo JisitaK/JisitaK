@@ -1,6 +1,6 @@
 # Hi 👋, I'm Jisita Karpuram
 
-## Data Engineer | Cloud & Big Data Specialist
+## Data Engineer
 
 I'm a passionate **Data Engineer** with extensive experience architecting and building scalable data solutions. I specialize in transforming complex data challenges into elegant, efficient pipelines that drive business intelligence and analytics.
 
